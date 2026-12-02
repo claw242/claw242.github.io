@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://claw242.github.io/sitemap.xml
